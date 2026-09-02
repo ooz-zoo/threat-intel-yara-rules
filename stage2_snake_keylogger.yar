@@ -44,5 +44,5 @@ rule SnakeKeyLogger_Remington_Generic
     condition:
         uint16(0) == 0x5A4D and
         ($productname or $brand) and
-        ( 4 of ($php*) or 3 of ($timer*) or $device_wifi_history_creds or $antibot_sandbox )
+        ( 4 of ($php*) or 3 of ($timer*) or $device_wifi_key_fetch_regex or $antibot_sandbox )
 }
