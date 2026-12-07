@@ -1,1 +1,1 @@
-# collection of my yara rules
+# Yara rule collection
